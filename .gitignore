@@ -1,0 +1,11 @@
+# virtual environments
+venv/
+.venv/
+env/
+
+# logs
+log.txt
+
+# python cache
+__pycache__/
+*.pyc
